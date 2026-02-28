@@ -1,0 +1,20 @@
+.cardsInPlay{
+    display: flex;
+    flex-direction: row;
+}
+
+.cardName{
+    color: red;
+    margin: 10px;
+}
+.cardAttack{
+    color: rgb(0, 0, 0);
+    margin: 10px;
+}
+.cardHealth{
+    color: rgb(33, 0, 151);
+    margin: 10px;
+}
+.golden{
+    text-decoration: underline;
+}

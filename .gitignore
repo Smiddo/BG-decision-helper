@@ -1,0 +1,4 @@
+node_modules/
+Power.log
+.DS_Store
+*.log
